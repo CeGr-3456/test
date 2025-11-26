@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Envoie un message choubidou</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #e7f0fa; /* bleu très clair */
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background: #1e73be; /* bleu principal */
+        color: white;
+        text-align: center;
+        padding: 25px;
+        font-size: 28px;
+        font-weight: bold;
+    }
+    .container {
+        max-width: 600px;
+        background: white;
+        margin: 40px auto;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+        color: #1e73be;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #b5cce5;
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+    button {
+        background: #1e73be;
+        color: white;
+        padding: 12px;
+        border: none;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #155a94; /* bleu plus foncé */
+    }
+</style>
+</head>
+<body>
+
+<header>Envoie un message choubidou</header>
+
+<div class="container">
+    <h2>Contact</h2>
+    <p>Laissez-nous un message, nous vous répondrons rapidement.</p>
+
+    <form action="https://formspree.io/f/movzrnnq" method="POST">
+        <label>Votre email :</label>
+        <input type="email" name="email" required>
+
+        <label>Votre message :</label>
+        <textarea name="message" rows="6" required></textarea>
+
+        <button type="submit">Envoyer le message</button>
+    </form>
+</div>
+
+</body>
+</html>
